@@ -1,0 +1,14 @@
+C:\Users\nguye\RiderProjects\Body mass index-BMI\Body mass index-BMI\bin\Debug\net9.0\Body mass index-BMI.exe
+C:\Users\nguye\RiderProjects\Body mass index-BMI\Body mass index-BMI\bin\Debug\net9.0\Body mass index-BMI.deps.json
+C:\Users\nguye\RiderProjects\Body mass index-BMI\Body mass index-BMI\bin\Debug\net9.0\Body mass index-BMI.runtimeconfig.json
+C:\Users\nguye\RiderProjects\Body mass index-BMI\Body mass index-BMI\bin\Debug\net9.0\Body mass index-BMI.dll
+C:\Users\nguye\RiderProjects\Body mass index-BMI\Body mass index-BMI\bin\Debug\net9.0\Body mass index-BMI.pdb
+C:\Users\nguye\RiderProjects\Body mass index-BMI\Body mass index-BMI\obj\Debug\net9.0\Body mass index-BMI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nguye\RiderProjects\Body mass index-BMI\Body mass index-BMI\obj\Debug\net9.0\Body mass index-BMI.AssemblyInfoInputs.cache
+C:\Users\nguye\RiderProjects\Body mass index-BMI\Body mass index-BMI\obj\Debug\net9.0\Body mass index-BMI.AssemblyInfo.cs
+C:\Users\nguye\RiderProjects\Body mass index-BMI\Body mass index-BMI\obj\Debug\net9.0\Body mass index-BMI.csproj.CoreCompileInputs.cache
+C:\Users\nguye\RiderProjects\Body mass index-BMI\Body mass index-BMI\obj\Debug\net9.0\Body mass index-BMI.dll
+C:\Users\nguye\RiderProjects\Body mass index-BMI\Body mass index-BMI\obj\Debug\net9.0\refint\Body mass index-BMI.dll
+C:\Users\nguye\RiderProjects\Body mass index-BMI\Body mass index-BMI\obj\Debug\net9.0\Body mass index-BMI.pdb
+C:\Users\nguye\RiderProjects\Body mass index-BMI\Body mass index-BMI\obj\Debug\net9.0\Body mass index-BMI.genruntimeconfig.cache
+C:\Users\nguye\RiderProjects\Body mass index-BMI\Body mass index-BMI\obj\Debug\net9.0\ref\Body mass index-BMI.dll
